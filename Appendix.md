@@ -2,9 +2,8 @@
 2. [User Manual](#usermanual)
 
 ## Obstacles and Challenges <a name="challgenges"></a>
-Lorem Ipsum <br/>
-Lorem Ipsum <br/>
-Lorem Ipsum <br/>
+* Receiving Task --> POST Requests die den Task triggern per Unique ID
+* Plagiarism Checker API --> Proxy
 
 ## User Manual <a name="usermanual"></a>
 Um den Prozess lauffähig zu machen gibt es einige Punkte die berücksichtigt werden müssen ...
