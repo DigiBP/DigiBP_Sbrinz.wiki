@@ -19,3 +19,5 @@ Group members:
 * Dejan Trifunovic 
 * Luca Herzig
 
+Coach:
+* Maja Spahic 
