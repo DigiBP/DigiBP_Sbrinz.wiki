@@ -11,6 +11,7 @@ Um den Prozess lauffähig zu machen gibt es einige Punkte die berücksichtigt we
 * MySQL
 * Hosting
 * API Keys etc
+* Sobald ich meinen Proxy entferne, wird der Upload nicht funktionieren... ich habe euch die ... zur Verfügung gestellt.
 
 ## Presentation
 * Link zu dem Video / zu der Präsi
