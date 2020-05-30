@@ -32,7 +32,7 @@ Im gegensatz zur Spell checker API wo die Credentials (username und ApiKey) in d
 
 | Key | Value |
 |-----|-------|
-|Authorization| Basic _<base64 encrypted credentials>_|
+|Authorization| Basic _\<base64 encrypted credentials\>_|
 
 
 Achtung, dies ist jedoch nur bei einem der beiden service tasks notwendig. (der der die direkte anfrage an die API macht). 
