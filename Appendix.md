@@ -15,9 +15,9 @@ Since PHP scripts are used in two specific situations, an environment that can i
 **Modification PHP Script "index.php"**<br/>
 To make sure that the data entered in the [Online Form](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/5.-Technical-Implementation#onlineForm) is written correctly into the database, the PHP script "index.php" must contain your personal database credentials. In the PHP script, the following four self-explanatory variables must be adjusted.
 
-    $servername = "SERVERNAME_OF_THE_DATABASE";
-    $username = "USERNAME";
-    $password = "PASSWORD";
+    $servername = \<"SERVERNAME_OF_THE_DATABASE"\>;
+    $username = "USERNAME_OF_THE_DB_USER";
+    $password = "PASSWORD_OF_THE_DB_USER";
     $dbname = "DATABASE_NAME";
 
 The premise that the credentials can be entered in the file is therefore an already installed and working database.
@@ -35,6 +35,8 @@ In contrast to the spell checker API where the credentials (username and ApiKey)
 |Authorization| Basic _\<base64 encrypted credentials\>_|
 
 **Modification PHP Script "plagiarism.php"**<br/>
+Um sicher zu stellen, dass das PHP Script fehlerfrei angefragt werden kann müssen die
+
 
     $host = 'https://plagiarismsearch.com/api/v3/reports/create';
     $username = 'USERNAME';
