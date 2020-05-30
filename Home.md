@@ -1,5 +1,4 @@
 Welcome to the DigiBP_Sbrinz wiki with the freshly developed proofreading application!  <br/>
-
 <br/>
 ![Welcome gif](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Welcome.gif)
 <br/>
