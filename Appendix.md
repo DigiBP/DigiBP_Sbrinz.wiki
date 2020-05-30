@@ -10,7 +10,7 @@ Since PHP scripts are used in two specific situations, an environment that can i
 **Modification PHP Script "index.php"**<br/>
 To make sure that the data entered in the [Online Form](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/5.-Technical-Implementation#onlineForm) is written correctly into the database, the PHP script "index.php" must contain your personal database credentials. In the PHP script, the following four self-explanatory variables must be adjusted.
 
-    $servername = _<"SERVERNAME_OF_THE_DATABASE">_;
+    $servername = "SERVERNAME_OF_THE_DATABASE";
     $username = "USERNAME_OF_THE_DB_USER";
     $password = "PASSWORD_OF_THE_DB_USER";
     $dbname = "DATABASE_NAME";
@@ -29,13 +29,15 @@ In contrast to the spell checker API where the credentials (username and ApiKey)
 |:-----|:-------|
 |Authorization| Basic _\<base64 encrypted credentials\>_|
 
+⚠️ Please note that in Camunda, in one of the two service tasks the credentials of the plagiarism checker API, and in the other the credentials of the proxy have been specified.
+
 **Modification PHP Script "plagiarism.php"**<br/>
-Um sicher zu stellen, dass das PHP Script fehlerfrei angefragt werden kann müssen die
+Um sicher zu stellen, dass das PHP Script ohne Fehler angefragt werden kann, müssen die folgenden zwei variablen angepasst werden.
 
-
-    $host = 'https://plagiarismsearch.com/api/v3/reports/create';
     $username = 'USERNAME';
     $password = 'KEY';
+
+In contrast to Camunda, the credentials of the plagiarism checker API are specified here as plain text. 
 
 Da in unserem Beispiels dieser auf einen gehosteten server zugegriffen hat, ist bei uns dr Basic <base64 code> anders beim ersten und zweiten Service Task.
 
