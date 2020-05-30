@@ -23,11 +23,28 @@ To make sure that the data entered in the [Online Form](https://github.com/DigiB
 The premise that the credentials can be entered in the file is therefore an already installed and working database.
 
 **API Key "Spell Checker"**<br/>
-The API used is not a free product, so a license must be purchased for its use. For the project we got a free, but limited student ApiKey from the API developers. This key provided us with a certain request volume. As soon as this volume is used up, requests to the API can no longer be made and end with a response `Status: 403 Forbidden`. In this case you have to contact [languagetoolsplus](https://languagetoolplus.com/) and ask them for a new ApiKey. The current key is still stored in our Camunda BPMN [To Be Process Model](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/files/BPMN), but it is unclear how long it remains valid. 
+The API used is not a free product, so a license must be purchased for its use. For the project we got a free, but limited student ApiKey from the API developers. This key provided us with a certain request volume. As soon as this volume is used up or expired, requests to the API can no longer be made and end with a response `Status: 403 Forbidden`. In this case you have to contact [languagetoolsplus](https://languagetoolplus.com/) and ask them for a new ApiKey. The current key is still stored in our Camunda BPMN [To Be Process Model](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/files/BPMN), but it is unclear how long it remains valid. 
 
 **API Key "Plagiarism Checker"**<br/>
-Bei der verwendeten API handelt es sich nicht um ein gratis produkt, weshalb für deren benutzung eine kostenpflichtige Lizenz erworben werden muss. Für das Projekt haben wir jedoch eine gratis Version den Entiwcklern einen kostenlosen, aber limitierten Studenten-Key. Uns wurde mit diesem Key ein bestimmes Request-Volume zur Verfügung gestellt. Sobald dieses aufgebraucht ist, können Anfragen auf die API nicht mehr durchgeführt werden und Enden mit einem response `Status: 403 Forbidden` enden. In diesem Fall müssen sie mit den Entwicklern von [languagetoolsplus](https://languagetoolplus.com/) Kontakt aufnehmen und diese nach einem neuen Key bitten. Der jetzige key ist im Camunda BPMN To Be Model hinterlegt, jedoch ist unklar wie lange dieser noch gültig ist und kann zum Zeitpunkt des testens bereits abgelaufen sein.
+The API used is not a free product, so a license must be purchased for its use. However, we got a limited request volume for the project through registration. As soon as this volume is used up or expired, requests to the API can no longer be made and will end with a response `Status: 401 Unauthorized`. In this case, you need to create a new account by registering with a new e-mail address on the [web page](https://plagiarismsearch.com/plagiarism-api.html). The current key is still stored in the Camunda BPMN [To Be Process Model](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/files/BPMN), but due to the low volume it will expire soon.
 
+
+
+Bei der verwendeten API handelt es sich nicht um ein gratis produkt, weshalb für deren benutzung eine kostenpflichtige Lizenz erworben werden muss. Für das Projekt haben wir jedoch durch die registrierung ein limitiertes Request-Volume erhalten. Sobald dieses aufgebraucht oder abgelaufen ist, können Anfragen auf die API nicht mehr durchgeführt werden und Enden mit einem response `Status: 401 Unauthorized`. In diesem Fall müssen sie einen neuen Account erstellen indem sie sich mit einer neuen e-mail adresse auf der [webseite](https://plagiarismsearch.com/plagiarism-api.html) registrieren. Der jetzige key ist im Camunda BPMN To Be Model hinterlegt, jedoch ist dieser aufgrund des niedrigen Volumens demnächst abgelaufen.
+
+
+Im gegensatz zur ersten API wo die Credentials .... mitgegeben werden können, muss bei dieser API aufgrund eines anderen authorisierungsverfahrens (Basic Auth) das ... Base64 verschlüsselt werden.
+
+Achtung, dies ist jedoch nur bei einem der beiden service tasks notwendig. (der der die direkte anfrage an die API macht). 
+
+Bei 
+
+
+**Modification PHP Script "plagiarism.php"**<br/>
+
+$host = 'https://plagiarismsearch.com/api/v3/reports/create';
+$username = 'USERNAME';
+$password = 'KEY';
 
 
 * Hosting
