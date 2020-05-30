@@ -1,2 +1,1 @@
-Testfooter
-Test name
+© Team Sbrinz / Dejan Trifunovic, Luca Herzig
