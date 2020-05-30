@@ -29,21 +29,19 @@ In contrast to the spell checker API where the credentials (username and ApiKey)
 |:-----|:-------|
 |Authorization| Basic _\<base64 encrypted credentials\>_|
 
-⚠️ Please note that in Camunda, in one of the two service tasks the credentials of the plagiarism checker API, and in the other the credentials of the proxy have been specified.
+⚠️ **Please note** that in Camunda, in one of the two service tasks, the credentials of the plagiarism checker API were specified, and in the other the credentials of our personal web server. The reason for this is that our web server on which the proxy PHP script is stored is also protected by Basic Auth. So to request the PHP script we had to provide these credentials. That means for you, it depends on your web server configuration, if you have to specify an authorization in the header of the correspondent service task or not.  
 
 **Modification PHP Script "plagiarism.php"**<br/>
-Um sicher zu stellen, dass das PHP Script ohne Fehler angefragt werden kann, müssen die folgenden zwei variablen angepasst werden.
+To ensure that the PHP script can be queried without errors, the following two variables must be adjusted.
 
     $username = 'USERNAME';
-    $password = 'KEY';
+    $password = 'APIKEY';
 
-In contrast to Camunda, the credentials of the plagiarism checker API are specified here as plain text. 
+As username and password you enter the credentials, which will be displayed by the API provider after login on the web page. The following screenshots illustrate this.
 
-Da in unserem Beispiels dieser auf einen gehosteten server zugegriffen hat, ist bei uns dr Basic <base64 code> anders beim ersten und zweiten Service Task.
+![API credentials](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/API_credentials.png)
 
-
-* Hosting
-* Sobald ich meinen Proxy entferne, wird der Upload nicht funktionieren... ich habe euch die ... zur Verfügung gestellt.
+In contrast to Camunda, the credentials of the plagiarism checker API are specified in the "plagiarism.php" file as plain text. 
 
 ## Presentation
 * Link zu dem Video / zu der Präsi
