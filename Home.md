@@ -14,7 +14,8 @@ Source: [Seoclerk](https://www.seoclerk.com/proofreading/625526/Proofreading-and
 [3. General Overview](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/3.-General-Overview)<br/>
 [4. Process Overview](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/4.-Process-Overview)<br/>
 [5. Technical Implementation](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/5.-Technical-Implementation)<br/>
-[6. Results and Conclusion](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/6.-Results-and-Conclusion)<br/>
+[6. Results and Predictions](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/6.-Results-and-Predictions)<br/>
+[7. Conclusion](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/7.-Conclusion)<br/>
 <br/>
 <br/>
 
