@@ -1,1 +1,1 @@
-© Team Sbrinz / Dejan Trifunovic, Luca Herzig
+© Team Sbrinz - Dejan Trifunovic, Luca Herzig
