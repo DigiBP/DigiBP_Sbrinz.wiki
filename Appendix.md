@@ -37,11 +37,13 @@ To ensure that the PHP script can be queried without errors, the following two v
     $username = 'USERNAME';
     $password = 'APIKEY';
 
-As username and password you enter the credentials, which will be displayed by the API provider after login on the web page. The following screenshots illustrate this.
+As username and password you enter the credentials, which will be displayed by the API provider after login on the web page. The following screenshot illustrates this.
 
 ![API credentials](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/API_credentials.png)
 
 In contrast to Camunda, the credentials of the plagiarism checker API are specified in the "plagiarism.php" file as plain text. 
 
 ## Presentation
-* Link zu dem Video / zu der Präsi
+Lorem Ipsum<br/>
+Lorem Ipsum<br/>
+Lorem Ipsum<br/>
