@@ -28,17 +28,11 @@ The API used is not a free product, so a license must be purchased for its use. 
 **API Key "Plagiarism Checker"**<br/>
 The API used is not a free product, so a license must be purchased for its use. However, we got a limited request volume for the project through registration. As soon as this volume is used up or expired, requests to the API can no longer be made and will end with a response `Status: 401 Unauthorized`. In this case, you need to create a new account by registering with a new e-mail address on the [web page](https://plagiarismsearch.com/plagiarism-api.html). The current key is still stored in the Camunda BPMN [To Be Process Model](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/files/BPMN), but due to the low volume it will expire soon.
 
-Im gegensatz zur Spell checker API wo die Credentials (username und ApiKey) in der URL mitgegeben werden können, müssen bei dieser API aufgrund eines anderen authorization types (Basic Auth) die Credentials Base64 verschlüsselt und wie folgt im Camunda .... mitgeteilt werden.
+In contrast to the spell checker API where the credentials (username and ApiKey) can be included in the URL, this API requires, due to a different authorization type (Basic Auth), the credentials to be encrypted with Base64 and stored as header in Camunda as follows.
 
 | Key | Value |
-|-----|-------|
+|:-----|:-------|
 |Authorization| Basic _\<base64 encrypted credentials\>_|
-
-
-Achtung, dies ist jedoch nur bei einem der beiden service tasks notwendig. (der der die direkte anfrage an die API macht). 
-
-Bei 
-
 
 **Modification PHP Script "plagiarism.php"**<br/>
 
