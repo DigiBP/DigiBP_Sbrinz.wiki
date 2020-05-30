@@ -1,10 +1,5 @@
-1. [Obstacles and Challenges](#challenges)
-2. [User Manual](#usermanual)
-3. [Presentation](#presentation)
-
-## Obstacles and Challenges <a name="challgenges"></a>
-* Receiving Task --> POST Requests die den Task triggern per Unique ID
-* Plagiarism Checker API --> Proxy
+1. [User Manual](#usermanual)
+2. [Presentation](#presentation)
 
 ## User Manual <a name="usermanual"></a>
 In order to be able to run the process through to the end without errors, a few points must be taken into account. These points are explained in this subchapter.
@@ -15,7 +10,7 @@ Since PHP scripts are used in two specific situations, an environment that can i
 **Modification PHP Script "index.php"**<br/>
 To make sure that the data entered in the [Online Form](https://github.com/DigiBP/DigiBP_Sbrinz/wiki/5.-Technical-Implementation#onlineForm) is written correctly into the database, the PHP script "index.php" must contain your personal database credentials. In the PHP script, the following four self-explanatory variables must be adjusted.
 
-    $servername = \<"SERVERNAME_OF_THE_DATABASE"\>;
+    $servername = _<"SERVERNAME_OF_THE_DATABASE">_;
     $username = "USERNAME_OF_THE_DB_USER";
     $password = "PASSWORD_OF_THE_DB_USER";
     $dbname = "DATABASE_NAME";
