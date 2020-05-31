@@ -1,7 +1,6 @@
 ![Welcome gif](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Welcome.gif)
 
-Here you can find the newly developed proofreading process of the Sbrinz group :smile:
-<br/>
+Here you can find the newly developed proofreading process of the Sbrinz group.
 <br/>
 <br/>
 <br/>
