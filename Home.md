@@ -3,7 +3,6 @@
 Here you can find the newly developed proofreading process of the Sbrinz group.
 <br/>
 <br/>
-<br/>
 #### Group members
 * Dejan Trifunovic 
 * Luca Herzig
