@@ -1,5 +1,6 @@
 1. [User Manual](#usermanual)
 2. [Presentation](#presentation)
+3. [Issue: Google in combination with Integromat](#issue)
 
 ## User Manual <a name="usermanual"></a>
 In order to be able to run the process through to the end without errors, a few points must be taken into account. These points are explained in this subchapter.
@@ -47,3 +48,7 @@ In contrast to Camunda, the credentials of the plagiarism checker API are specif
 Lorem Ipsum<br/>
 Lorem Ipsum<br/>
 Lorem Ipsum<br/>
+
+## Issue: Google in combination with Integromat <a name="issue"></a>
+Due to the incoming information that problems have recently occurred when using Google Services (Gmail or Google Drive) in connection with Integormat, we have checked this for ourselves. At the time of our check, 02.06.2020 at 23:00, the systems were working without problems as the following screenshots show.
+
