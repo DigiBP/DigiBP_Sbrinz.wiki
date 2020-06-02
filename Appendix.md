@@ -1,6 +1,9 @@
-1. [User Manual](#usermanual)
-2. [Presentation](#presentation)
+1. [Presentation](#presentation)
+2. [User Manual](#usermanual)
 3. [Issue: Google in combination with Integromat](#issue)
+
+## Presentation
+The presentation of our product can be found as video under the following [link](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/presentation). Since it cannot be rendered within GitHub due to its size, it must be downloaded to watch it.
 
 ## User Manual <a name="usermanual"></a>
 In order to be able to run the process through to the end without errors, a few points must be taken into account. These points are explained in this subchapter.
@@ -43,9 +46,6 @@ As username and password you enter the credentials, which will be displayed by t
 ![API credentials](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/API_credentials.png)
 
 In contrast to Camunda, the credentials of the plagiarism checker API are specified in the "plagiarism.php" file as plain text. 
-
-## Presentation
-The presentation of our product can be found as video under the following [link](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/presentation). Since it cannot be rendered within GitHub due to its size, it must be downloaded to watch it.
 
 ## Issue: Google in combination with Integromat <a name="issue"></a>
 Due to the incoming information that problems have recently occurred when using Google Services (Gmail or Google Drive) in connection with Integormat, we have checked this for ourselves. At the time of our check, 02.06.2020 about 23:00, the systems were working without problems as the following screenshots show.
