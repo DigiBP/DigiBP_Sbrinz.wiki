@@ -50,10 +50,12 @@ Lorem Ipsum<br/>
 Lorem Ipsum<br/>
 
 ## Issue: Google in combination with Integromat <a name="issue"></a>
-Due to the incoming information that problems have recently occurred when using Google Services (Gmail or Google Drive) in connection with Integormat, we have checked this for ourselves. At the time of our check, 02.06.2020 at 23:00, the systems were working without problems as the following screenshots show.
+Due to the incoming information that problems have recently occurred when using Google Services (Gmail or Google Drive) in connection with Integormat, we have checked this for ourselves. At the time of our check, 02.06.2020 about 23:00, the systems were working without problems as the following screenshots show.
 
 ![Check Dialogflow](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Service_Check_1.png)
 
 ![Check Integromat](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Service_Check_2.png)
 
 ![Check GMail](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Service_Check_3.png)
+
+We didn't make any more checks after that. We can therefore say that up to this point everything has worked perfectly.
