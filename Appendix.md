@@ -45,10 +45,7 @@ As username and password you enter the credentials, which will be displayed by t
 In contrast to Camunda, the credentials of the plagiarism checker API are specified in the "plagiarism.php" file as plain text. 
 
 ## Presentation
-Lorem Ipsum<br/>
-Lorem Ipsum<br/>
-Lorem Ipsum<br/>
-The presentation of our product can be found as video under the following [link](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/presentation).
+The presentation of our product can be found as video under the following [link](https://github.com/DigiBP/DigiBP_Sbrinz/tree/master/presentation). Since it cannot be rendered within GitHub due to its size, it must be downloaded to watch it.
 
 ## Issue: Google in combination with Integromat <a name="issue"></a>
 Due to the incoming information that problems have recently occurred when using Google Services (Gmail or Google Drive) in connection with Integormat, we have checked this for ourselves. At the time of our check, 02.06.2020 about 23:00, the systems were working without problems as the following screenshots show.
