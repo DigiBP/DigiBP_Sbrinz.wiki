@@ -58,4 +58,4 @@ Due to the incoming information that problems have recently occurred when using 
 
 ![Check GMail](https://github.com/DigiBP/DigiBP_Sbrinz/blob/master/images/Service_Check_3.png)
 
-We didn't make any more checks after that. We can therefore say that up to this point everything has worked perfectly.
+We did not make any more checks after that. We can therefore say that up to this point everything has worked perfectly.
